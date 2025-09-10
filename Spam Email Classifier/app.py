@@ -45,3 +45,4 @@ if st.button("Predict"):
 st.write("---")
 st.write("This app uses a Naive Bayes classifier trained on the SMS Spam dataset.")
 st.write("Developed with ❤️ using Streamlit by Vasudev Verma.")
+    
