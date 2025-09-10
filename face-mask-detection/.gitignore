@@ -1,0 +1,10 @@
+# Ignore dataset
+data/
+*.zip
+data
+# Ignore virtual env
+venv/
+
+# Ignore cache
+__pycache__/
+*.pyc
